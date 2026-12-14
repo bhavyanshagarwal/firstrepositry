@@ -1,3 +1,3 @@
 # firstrepositry
 <br>
-my name is bhavyansh
+author is bhavyansh
